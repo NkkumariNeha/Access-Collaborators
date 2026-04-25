@@ -1,0 +1,242 @@
+.register-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+.register-card {
+  background: #fff;
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+  border-top: 3px solid #4300ff;
+  border-radius: 15px;
+  overflow: hidden;
+}
+.register-card label {
+  color: #c9b4c5 !important;
+}
+.register-container .register-card input[type="email"]::placeholder,
+.register-container .register-card input[type="text"]::placeholder,
+.register-container .register-card input[type="password"]::placeholder {
+  color: #c9b4c5 !important;
+}
+.register-card h3 {
+  font-size: 20px !important;
+}
+.register-container .register-card .form-control:focus,
+.register-container .register-card .form-select:focus {
+  border: 1px solid #4300ff !important;
+  box-shadow: none !important;
+}
+.register-card select {
+  color: #c9b4c5 !important;
+}
+#teacher_class {
+  display: none;
+}
+.left-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+}
+.left-section img {
+  max-width: 100%;
+}
+.register-container .register-card .form-control:focus {
+  border: 1px solid #4300ff !important;
+  box-shadow: none !important;
+}
+.btn-custom {
+  background: #1a73e8;
+  color: #fff;
+  border-radius: 8px;
+  padding: 10px;
+  font-weight: 500;
+}
+.btn-custom:hover {
+  background: #0056d2;
+  color: #fff;
+}
+.small-text {
+  font-size: 14px;
+  color: #c9b4c5;
+}
+#strength {
+  font-weight: bold;
+  margin-top: 5px;
+}
+.weak {
+  color: red;
+}
+.medium {
+  color: orange;
+}
+.strong {
+  color: green;
+}
+
+.user-card-horizontal {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.28);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 2px solid #091057;
+  border-radius: 10px;
+  padding: 18px 22px;
+  margin-top: 10px;
+  color: #313131;
+  background-color: #fff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+.user-card-horizontal .user-left {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.user-card-horizontal .user-left img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 3px solid #4300ff;
+  object-fit: cover;
+}
+
+.user-card-horizontal .user-info h3 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.user-card-horizontal .username {
+  font-size: 14px;
+  color: #313131;
+}
+
+.user-card-horizontal .meta {
+  margin-top: 6px;
+  display: flex;
+  gap: 15px;
+  font-size: 13px;
+  color: #313131;
+}
+
+.user-card-horizontal .meta i {
+  margin-right: 6px;
+  color: #ffd369;
+}
+
+.user-card-horizontal .user-right {
+  text-align: right;
+}
+
+.user-card-horizontal .status-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+
+.user-card-horizontal .status-badge.active {
+  background: #2ecc71;
+}
+
+.user-card-horizontal .status-badge.inactive {
+  background: #e74c3c !important;
+}
+
+.user-card-horizontal .btn {
+  display: block;
+  width: 160px;
+  margin-bottom: 6px;
+  border: none;
+  padding: 8px;
+  border-radius: 8px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.user-card-horizontal .btn-view {
+  background: #3498db;
+  color: #fff;
+}
+
+.user-card-horizontal .btn-reset {
+  background: #f39c12;
+  color: #fff;
+}
+
+.user-card-horizontal .btn-view:hover {
+  background: #2980b9;
+}
+.user-card-horizontal .status-badge {
+  color: #fff !important;
+}
+.user-card-horizontal .btn-reset:hover {
+  background: #d68910;
+}
+
+.user-card-horizontal .toggle {
+  display: flex;
+  gap: 6px;
+}
+
+.user-card-horizontal .btn-active {
+  background: #2ecc71;
+  color: #fff !important;
+  flex: 1;
+}
+
+.user-card-horizontal .btn-inactive {
+  background: #e74c3c;
+  color: #fff;
+  flex: 1;
+}
+/* ===== Mobile Responsive User Card ===== */
+@media (max-width: 768px) {
+  .user-card-horizontal {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 15px;
+  }
+
+  .user-card-horizontal .user-left {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .user-card-horizontal .user-left img {
+    width: 90px;
+    height: 90px;
+  }
+
+  .user-card-horizontal .user-info h3 {
+    font-size: 18px;
+  }
+
+  .user-card-horizontal .meta {
+    flex-direction: column;
+    gap: 6px;
+    align-items: center;
+  }
+
+  .user-card-horizontal .user-right {
+    width: 100%;
+    text-align: center;
+  }
+
+  .user-card-horizontal .user-right .btn {
+    width: 100%;
+  }
+
+  .user-card-horizontal .toggle {
+    justify-content: center;
+  }
+}
