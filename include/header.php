@@ -44,5 +44,6 @@
     <link rel="stylesheet" href="css/login.css?v=7">
     <link rel="stylesheet" href="css/users.css?v=7">
     <link rel="stylesheet" href="css/responsive.css?v=9">
+    <link rel="stylesheet" href="css/idcard.css">
 </head>
 <body>
